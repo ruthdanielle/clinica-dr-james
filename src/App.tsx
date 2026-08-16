@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion';
 import { useState } from 'react';
-import { FaBars, FaEnvelope, FaMapMarkerAlt, FaStar, FaTimes, FaTooth, FaWhatsapp } from 'react-icons/fa';
+import { FaBars, FaEnvelope, FaMapMarkerAlt, FaTimes, FaTooth, FaWhatsapp } from 'react-icons/fa';
 import Logo from './components/Logo';
 
 const treatments = [
@@ -17,21 +17,6 @@ const highlights = [
   'Atendimento humanizado',
   'Ambiente confortável',
   'Localização privilegiada',
-];
-
-const reviews = [
-  {
-    name: 'Ana L.',
-    role: 'Paciente',
-    comment: 'Atendimento impecável, ambiente sofisticado e resultados incríveis.',
-    rating: 5,
-  },
-  {
-    name: 'Marcos P.',
-    role: 'Paciente',
-    comment: 'Profissional muito preparado, acolhedor e com tecnologia de ponta.',
-    rating: 5,
-  },
 ];
 
 const navItems = [

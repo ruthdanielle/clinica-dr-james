@@ -12,7 +12,6 @@ interface LogoProps {
 
 function Logo({
   className = '',
-  size = 'h-12 w-12',
   showText = true,
   title = 'Dr. James Moreira Jr.',
   subtitle = 'Cirurgião-Dentista',
