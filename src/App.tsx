@@ -86,30 +86,72 @@ function App() {
       </header>
 
       <main id="home">
-        <section className="relative overflow-hidden bg-gradient-to-br from-[#f8fafc] via-[#eef2f6] to-[#dfe5ec] px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
-          <div className="absolute inset-0 opacity-60">
-            <div className="absolute left-[-5%] top-[-10%] h-56 w-56 rounded-full bg-white/80 blur-3xl" />
-            <div className="absolute bottom-[-10%] right-[-5%] h-72 w-72 rounded-full bg-[#aeb8c7]/40 blur-3xl" />
-          </div>
-          <div className="relative mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[1.1fr_0.9fr]">
-            <motion.div initial={{ opacity: 0, y: 40 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.6 }}>
-              <p className="mb-4 inline-flex rounded-full border border-[var(--accent-border)] bg-white/70 px-4 py-2 text-sm font-semibold text-[var(--accent-dark)] shadow-sm">Excelência clínica</p>
-              <h1 className="max-w-2xl text-4xl font-semibold leading-tight tracking-[-0.03em] text-[var(--text-h)] sm:text-5xl lg:text-6xl">
-                Transformando sorrisos com excelência e tecnologia
-              </h1>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-                <a href="https://wa.me/5511991691705" target="_blank" rel="noreferrer" className="flex items-center justify-center gap-2 rounded-full border border-[var(--accent-dark)] bg-[var(--accent-dark)] px-6 py-3 font-semibold text-white shadow-[var(--shadow)] transition hover:-translate-y-0.5 hover:bg-[var(--text-h)]">
-                  <FaWhatsapp /> Agendar Consulta
-                </a>
-              </div>
-            </motion.div>
+       <section className="relative isolate overflow-hidden bg-gradient-to-br from-[#f8fafc] via-[#eef2f6] to-[#dfe5ec] px-4 py-20 sm:px-6 lg:px-8 lg:py-12">
+        {/* Luzes de fundo */}
+        <div className="pointer-events-none absolute inset-0">
+          <div className="absolute left-[-8%] top-[-15%] h-72 w-72 rounded-full bg-white/80 blur-3xl" />
+          <div className="absolute right-[-8%] top-[20%] h-96 w-96 rounded-full bg-white/50 blur-3xl" />
+          <div className="absolute bottom-[-20%] left-[20%] h-80 w-80 rounded-full bg-[#aeb8c7]/30 blur-3xl" />
+        </div>
 
-            <motion.div initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.7 }} className="relative">
-              <div className="absolute inset-0 rounded-[2rem]" />
-              <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Ambiente moderno da clínica odontológica" className="h-[500px] w-full rounded-[2rem] border border-white/80 object-cover shadow-[var(--shadow-hover)]" />
-            </motion.div>
-          </div>
-        </section>
+        {/* Logo em marca d'água */}
+        <div className="pointer-events-none absolute right-[-80px] top-1/2 hidden h-[500px] w-[500px] -translate-y-1/2 opacity-[0.035] lg:block">
+          <img
+            src="/logo.png"
+            alt=""
+            className="h-full w-full object-contain"
+          />
+        </div>
+
+        {/* Elemento decorativo */}
+        <div className="pointer-events-none absolute left-[8%] top-1/2 hidden h-px w-20 bg-[var(--accent-dark)] opacity-20 lg:block" />
+
+        <div className="relative mx-auto max-w-5xl">
+          <motion.div
+            initial={{ opacity: 0, y: 40 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6 }}
+            className="max-w-3xl"
+          >
+            <p className="mb-5 inline-flex rounded-full border border-[var(--accent-border)] bg-white/70 px-4 py-2 text-sm font-semibold tracking-wide text-[var(--accent-dark)] shadow-sm backdrop-blur-sm">
+              Cirurgião-Dentista
+            </p>
+
+            <h1 className="max-w-3xl text-4xl font-semibold leading-[1.08] tracking-[-0.035em] text-[var(--text-h)] sm:text-5xl lg:text-6xl">
+              Odontologia que une{' '}
+              <span className="text-[var(--accent-dark)]">
+                precisão, tecnologia e confiança
+              </span>
+            </h1>
+
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-[var(--text)] sm:text-xl">
+              Atendimento personalizado para cuidar da saúde e da estética do seu
+              sorriso, com atenção em cada etapa do tratamento.
+            </p>
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
+              <a
+                href="https://wa.me/5511991691705"
+                target="_blank"
+                rel="noreferrer"
+                className="flex items-center justify-center gap-2 rounded-full border border-[var(--accent-dark)] bg-[var(--accent-dark)] px-7 py-3.5 font-semibold text-white shadow-[var(--shadow)] transition hover:-translate-y-0.5 hover:bg-[var(--text-h)]"
+              >
+                <FaWhatsapp />
+                Agendar Consulta
+              </a>
+            </div>
+
+            {/* Especialidades */}
+            <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm font-medium text-[var(--text)]">
+              <span>Endodontia</span>
+              <span className="text-[var(--accent-dark)] opacity-50">•</span>
+              <span>Prótese</span>
+              <span className="text-[var(--accent-dark)] opacity-50">•</span>
+              <span>Implantes</span>
+            </div>
+          </motion.div>
+        </div>
+      </section>
 
         <section id="estrutura" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="grid items-center ">
@@ -160,32 +202,10 @@ function App() {
           </div>
         </section>
 
-        <section id="avaliacoes" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
-          <div className="mb-10 max-w-2xl">
-            <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[var(--accent)]">Avaliações</p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-[-0.025em] text-[var(--text-h)] sm:text-4xl">Experiências reais de pacientes que confiam no nosso cuidado</h2>
-          </div>
-          <div className="grid gap-6 lg:grid-cols-2">
-            {reviews.map((review) => (
-              <motion.article key={review.name} initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true, amount: 0.2 }} className="rounded-[1.75rem] border border-[var(--border)] bg-white p-7 shadow-[var(--shadow)]">
-                <div className="flex items-center gap-4">
-                  <div className="flex h-14 w-14 items-center justify-center rounded-full border border-[var(--accent-border)] bg-[var(--accent-bg)] text-lg font-semibold text-[var(--accent-dark)]">{review.name.charAt(0)}</div>
-                  <div>
-                    <h3 className="font-semibold text-[var(--text-h)]">{review.name}</h3>
-                    <p className="text-sm text-slate-500">{review.role}</p>
-                  </div>
-                </div>
-                <div className="mt-4 flex gap-1 text-amber-400">
-                  {Array.from({ length: review.rating }).map((_, idx) => (
-                    <FaStar key={idx} />
-                  ))}
-                </div>
-                <p className="mt-4 text-base leading-8 text-[var(--text-muted)]">“{review.comment}”</p>
-              </motion.article>
-            ))}
-          </div>
-          {/* <GoogleReviews /> */}
-        </section>
+        {/* <section id="avaliacoes" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
+          
+          <GoogleReviews />
+        </section> */}
 
         <section id="localizacao" className="mx-auto max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
           <div className="rounded-[2rem] border border-[var(--border)] bg-white p-6 shadow-[var(--shadow)] sm:p-8">
@@ -205,28 +225,108 @@ function App() {
         </section>
       </main>
 
-      <footer id="contato" className="border-t border-[var(--border)] bg-[#202a38] py-16 text-slate-300">
-        <div className="mx-auto grid max-w-7xl gap-10 px-4 sm:px-6 lg:grid-cols-[1.2fr_0.8fr] lg:px-8">
-          <div>
-            <div className="flex items-center gap-3">
-              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-gradient-to-br from-[#eef2f7] to-[#aeb8c7] text-[#3d4c61] shadow-md">
-                <FaTooth />
+      <footer
+        id="contato"
+        className="relative overflow-hidden border-t border-[var(--border)] bg-gradient-to-br from-[#e8edf3] via-[#dde4ec] to-[#d2dbe5] py-16 text-[var(--text)]"
+      >
+        {/* Elementos decorativos */}
+        <div className="pointer-events-none absolute inset-0">
+          <div className="absolute bottom-[-120px] left-[-80px] h-72 w-72 rounded-full bg-white/50 blur-3xl" />
+          <div className="absolute right-[-100px] top-[-120px] h-80 w-80 rounded-full bg-white/40 blur-3xl" />
+        </div>
+
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+          <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-20">
+            {/* Identidade */}
+            <div>
+              <div className="flex items-center gap-4">
+                <div className="flex h-14 w-14 items-center justify-center rounded-full bg-white/80 text-[var(--accent-dark)] shadow-sm">
+                  <FaTooth className="text-xl" />
+                </div>
+
+                <div>
+                  <p className="text-xl font-semibold tracking-tight text-[var(--text-h)]">
+                    Dr. James Moreira Jr.
+                  </p>
+
+                  <p className="mt-0.5 text-sm text-[var(--text)]/70">
+                    Cirurgião-Dentista
+                  </p>
+                </div>
               </div>
-              <div>
-                <p className="text-lg font-semibold text-white">Dr. James Moreira Jr.</p>
-                <p className="text-sm text-slate-400">Cirurgião-Dentista</p>
+
+              <p className="mt-6 max-w-md text-sm leading-relaxed text-[var(--text)]/75">
+                Odontologia que une precisão, tecnologia e confiança,
+                com atendimento personalizado e cuidado em cada detalhe.
+              </p>
+
+              {/* Registro profissional */}
+              <div className="mt-6">
+                <p className="text-xs font-semibold uppercase tracking-[0.14em] text-[var(--accent-dark)]/70">
+                  Registro profissional
+                </p>
+
+                <p className="mt-1 text-sm text-[var(--text)]/75">
+                  CRO-SP 176-792
+                </p>
+              </div>
+            </div>
+
+            {/* Contato */}
+            <div>
+              <p className="mb-5 text-xs font-semibold uppercase tracking-[0.16em] text-[var(--accent-dark)]">
+                Entre em contato
+              </p>
+
+              <div className="space-y-4">
+                <a
+                  href="https://wa.me/5511991691705"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="group flex items-center gap-3 text-sm text-[var(--text)] transition hover:text-[var(--accent-dark)]"
+                >
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/70 shadow-sm transition group-hover:bg-white">
+                    <FaWhatsapp />
+                  </span>
+
+                  WhatsApp
+                </a>
+
+                <a
+                  href="mailto:doutorjamesmoreira@gmail.com"
+                  className="group flex items-center gap-3 text-sm text-[var(--text)] transition hover:text-[var(--accent-dark)]"
+                >
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/70 shadow-sm transition group-hover:bg-white">
+                    <FaEnvelope />
+                  </span>
+
+                  doutorjamesmoreira@gmail.com
+                </a>
+
+                <div className="flex items-center gap-3 text-sm text-[var(--text)]">
+                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/70 shadow-sm">
+                    <FaMapMarkerAlt />
+                  </span>
+
+                  Rua Cap. Alberto Mendes, São Paulo - SP
+                </div>
               </div>
             </div>
           </div>
-          <div className="space-y-4">
-            <a href="https://wa.me/5511991691705" target="_blank" rel="noreferrer" className="flex items-center gap-3 text-sm transition hover:text-white"><FaWhatsapp /> WhatsApp </a>
-            <a href="mailto:doutorjamesmoreira@gmail.com" className="flex items-center gap-3 text-sm transition hover:text-white"><FaEnvelope /> doutorjamesmoreira@gmail.com</a>
-            <div className="flex items-center gap-3 text-sm"><FaMapMarkerAlt /> Rua Cap. Alberto Mendes, São Paulo - SP</div>
+
+          {/* Rodapé inferior */}
+          <div className="mt-12 flex flex-col gap-4 border-t border-[var(--accent-dark)]/10 pt-6 text-xs text-[var(--text)]/60 sm:flex-row sm:items-center sm:justify-between">
+            <p>
+              © 2026 Dr. James Moreira Jr. Todos os direitos reservados.
+            </p>
+
+            <button
+              onClick={() => scrollToSection('home')}
+              className="text-left font-semibold text-[var(--accent-dark)] transition hover:text-[var(--text-h)]"
+            >
+              Voltar ao topo ↑
+            </button>
           </div>
-        </div>
-        <div className="mx-auto mt-10 flex max-w-7xl flex-col gap-3 border-t border-white/10 px-4 pt-6 text-sm text-slate-400 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
-          <p>© 2026 Dr. James Moreira Jr. Todos os direitos reservados.</p>
-          <button onClick={() => scrollToSection('home')} className="text-left font-medium text-slate-300 transition hover:text-white">Voltar ao topo</button>
         </div>
       </footer>
 
