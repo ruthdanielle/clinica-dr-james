@@ -2,6 +2,7 @@ import { motion } from 'framer-motion';
 import { useState } from 'react';
 import { FaBars, FaEnvelope, FaMapMarkerAlt, FaTimes, FaTooth, FaWhatsapp } from 'react-icons/fa';
 import Logo from './components/Logo';
+import doutor2 from './assets/doutor2.jpg';
 
 const treatments = [
   { icon: <FaTooth className="text-2xl" />, title: 'Endodontia', description: 'Tratamento conservador para preservar sua saúde e conforto.' },
@@ -157,7 +158,7 @@ function App() {
         <section id="doutor" className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
           <div className="grid items-center gap-10 lg:grid-cols-2">
             <motion.div initial={{ opacity: 0, x: -20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.25 }}>
-              <img src="../src/assets/doutor2.jpg" alt="Dentista especialista" className="h-[480px] w-full rounded-[2rem] border border-[var(--border)] object-cover shadow-[var(--shadow)]" />
+              <img src={doutor2} alt="Dentista especialista" className="h-[480px] w-full rounded-[2rem] border border-[var(--border)] object-cover shadow-[var(--shadow)]" />
             </motion.div>
             <motion.div initial={{ opacity: 0, x: 20 }} whileInView={{ opacity: 1, x: 0 }} viewport={{ once: true, amount: 0.25 }}>
               <p className="text-sm font-semibold uppercase tracking-[0.3em] text-[var(--accent)]">Sobre o Doutor</p>
